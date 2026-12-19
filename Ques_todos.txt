@@ -7,7 +7,7 @@
     • Find Minimum in Rotated Sorted Array - LeetCode #153 
     • Max Consecutive Ones - LeetCode #485 
     • Contains Duplicate - LeetCode #217 
-    • Majority Element - LeetCode #169 
+    • Majority Element - LeetCode #169 ✅
         
 
 2. Strings 
