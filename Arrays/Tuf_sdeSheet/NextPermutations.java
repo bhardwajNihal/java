@@ -1,4 +1,4 @@
-package Arrays.Tuf_sdeSheet;
+package java.Arrays.Tuf_sdeSheet;
 
 import java.lang.reflect.Array;
 import java.util.ArrayList;

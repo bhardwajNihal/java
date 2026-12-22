@@ -1,4 +1,4 @@
-package StacksAndQueues.Queues.Questions;
+package java.StacksAndQueues.Queues.Questions;
 
 public class Reverse {
  

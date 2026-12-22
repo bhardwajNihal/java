@@ -1,4 +1,4 @@
-package StacksAndQueues.Stacks;
+package java.StacksAndQueues.Stacks;
 
 import java.util.Stack;
 

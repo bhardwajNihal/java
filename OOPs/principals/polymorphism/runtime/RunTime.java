@@ -1,4 +1,4 @@
-package OOPs.principals.polymorphism.runtime;
+package java.OOPs.principals.polymorphism.runtime;
 
 class Animal {
     void sound() {

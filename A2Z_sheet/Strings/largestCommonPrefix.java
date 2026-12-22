@@ -1,4 +1,4 @@
-package A2Z_sheet.Strings;
+package java.A2Z_sheet.Strings;
 
 
 public class largestCommonPrefix {

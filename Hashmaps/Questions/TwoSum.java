@@ -1,4 +1,4 @@
-package Hashmaps.Questions;
+package java.Hashmaps.Questions;
 
 import java.lang.reflect.Array;
 import java.util.Arrays;

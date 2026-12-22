@@ -1,4 +1,4 @@
-package Arrays.searching;
+package java.Arrays.searching;
 
 import java.util.Arrays;
 

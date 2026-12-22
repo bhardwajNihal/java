@@ -1,4 +1,4 @@
-package Maths;
+package java.Maths;
 
 import java.util.ArrayList;
 

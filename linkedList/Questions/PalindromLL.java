@@ -1,4 +1,4 @@
-package linkedList.Questions;
+package java.linkedList.Questions;
 import linkedList.Questions.*;
 import java.util.ArrayList;
 

@@ -1,4 +1,4 @@
-package Arrays.Tuf_sdeSheet;
+package java.Arrays.Tuf_sdeSheet;
 
 public class Sort_0s_1s_2s {
     

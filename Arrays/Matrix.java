@@ -1,4 +1,4 @@
-package Arrays;
+package java.Arrays;
 
 import java.util.Arrays;
 

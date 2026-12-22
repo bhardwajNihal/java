@@ -1,4 +1,4 @@
-package StacksAndQueues.Stacks.Questions;
+package java.StacksAndQueues.Stacks.Questions;
 
 public class TrappedRainwater {
     

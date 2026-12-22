@@ -1,4 +1,4 @@
-package linkedList;
+package java.linkedList;
 
 public class SinglyLL {
 

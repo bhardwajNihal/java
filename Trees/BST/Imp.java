@@ -1,4 +1,4 @@
-package Trees.BST;
+package java.Trees.BST;
 
 public class Imp {
     

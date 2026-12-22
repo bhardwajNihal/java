@@ -1,4 +1,4 @@
-package Trees.BinaryTree.Questions;
+package java.Trees.BinaryTree.Questions;
 
 import java.util.ArrayList;
 import java.util.List;

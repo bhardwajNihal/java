@@ -1,4 +1,4 @@
-package Maths;
+package java.Maths;
 
 public class Bitwise_operators {
     

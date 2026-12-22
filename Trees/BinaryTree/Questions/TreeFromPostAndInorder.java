@@ -1,4 +1,4 @@
-package Trees.BinaryTree.Questions;
+package java.Trees.BinaryTree.Questions;
 
 import java.util.HashMap;
 import java.util.Map;

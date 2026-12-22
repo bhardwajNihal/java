@@ -1,4 +1,4 @@
-package Arrays.PracticeQuestions.easy;
+package java.Arrays.PracticeQuestions.easy;
 
 import java.util.HashSet;
 

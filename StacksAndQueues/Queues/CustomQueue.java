@@ -1,4 +1,4 @@
-package StacksAndQueues.Queues;
+package java.StacksAndQueues.Queues;
 
 public class CustomQueue {
     

@@ -1,4 +1,4 @@
-package Hashmaps;
+package java.Hashmaps;
 
 import java.util.*;
 

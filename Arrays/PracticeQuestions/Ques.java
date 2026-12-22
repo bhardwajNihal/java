@@ -1,4 +1,4 @@
-package Arrays.PracticeQuestions;
+package java.Arrays.PracticeQuestions;
 
 import java.util.ArrayList;
 import java.util.Arrays;

@@ -1,4 +1,4 @@
-package linkedList.Questions;
+package java.linkedList.Questions;
 
 import linkedList.SinglyLL;
 // import linkedList.SinglyLL.Node;

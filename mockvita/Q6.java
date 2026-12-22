@@ -1,4 +1,4 @@
-package mockvita;
+package java.mockvita;
 
 public class Q6 {
     

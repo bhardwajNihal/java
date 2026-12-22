@@ -1,4 +1,4 @@
-package Graph;
+package java.Graph;
 
 import java.util.Arrays;
 import java.util.HashMap;

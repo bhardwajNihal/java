@@ -1,4 +1,4 @@
-package Graph.Questions;
+package java.Graph.Questions;
 
 public class NoOfEnclaves {
     

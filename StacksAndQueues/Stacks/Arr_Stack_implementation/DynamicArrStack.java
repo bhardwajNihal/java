@@ -1,4 +1,4 @@
-package StacksAndQueues.Stacks.Arr_Stack_implementation;
+package java.StacksAndQueues.Stacks.Arr_Stack_implementation;
 
 public class DynamicArrStack extends CustomStack{
  

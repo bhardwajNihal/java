@@ -1,4 +1,4 @@
-package Graph.Questions;
+package java.Graph.Questions;
 
 import java.util.LinkedList;
 import java.util.Queue;

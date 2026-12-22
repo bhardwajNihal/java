@@ -1,4 +1,4 @@
-package Arrays.sorting;
+package java.Arrays.sorting;
 
 import java.util.Arrays;
 

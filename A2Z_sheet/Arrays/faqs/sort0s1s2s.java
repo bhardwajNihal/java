@@ -1,3 +1,4 @@
+package java.A2Z_sheet.Arrays.faqs;
 public class sort0s1s2s {
     
 

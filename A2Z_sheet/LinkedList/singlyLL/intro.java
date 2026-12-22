@@ -1,4 +1,4 @@
-package A2Z_sheet.LinkedList.singlyLL;
+package java.A2Z_sheet.LinkedList.singlyLL;
 
 // linked list is a linear data structure
 // each data point is acutually a node

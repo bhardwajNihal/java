@@ -1,4 +1,4 @@
-package Graph;
+package java.Graph;
 
 import java.util.ArrayList;
 import java.util.List;

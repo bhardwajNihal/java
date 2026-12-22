@@ -1,4 +1,4 @@
-package Trees.BST.Ques;
+package java.Trees.BST.Ques;
 
 import Trees.BinaryTree.Implementation.Node;
 

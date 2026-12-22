@@ -1,4 +1,4 @@
-package Graph.Traversals;
+package java.Graph.Traversals;
 
 import java.lang.reflect.Array;
 import java.util.ArrayList;

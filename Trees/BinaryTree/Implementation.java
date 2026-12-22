@@ -1,4 +1,4 @@
-package Trees.BinaryTree;
+package java.Trees.BinaryTree;
 
 import java.util.LinkedList;
 import java.util.Queue;

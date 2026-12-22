@@ -1,4 +1,4 @@
-package Graph.Traversals;
+package java.Graph.Traversals;
 
 import java.util.ArrayList;
 import java.util.LinkedList;

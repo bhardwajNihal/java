@@ -1,4 +1,4 @@
-package OOPs.principals.inheritance;
+package java.OOPs.principals.inheritance;
 
 public class Child {
 

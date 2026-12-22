@@ -1,4 +1,4 @@
-package Trees.BinaryTree.Questions;
+package java.Trees.BinaryTree.Questions;
 
 public class Diameter {
     

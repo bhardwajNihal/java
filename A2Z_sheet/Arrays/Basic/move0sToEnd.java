@@ -1,4 +1,4 @@
-package A2Z_sheet.Arrays.Basic;
+package java.A2Z_sheet.Arrays.Basic;
 class Solution {
     public void moveZeroes_brute(int[] nums) {
         

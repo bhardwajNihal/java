@@ -1,4 +1,4 @@
-package A2Z_sheet.Recursion.implementationProbs;
+package java.A2Z_sheet.Recursion.implementationProbs;
 
 public class power {
 
